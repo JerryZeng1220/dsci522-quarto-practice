@@ -1,3 +1,7 @@
+## Published Report
+
+[View the Historical Horse Population in Canada report](https://jerryzeng1220.github.io/dsci522-quarto-practice/)
+
 ## DSCI 522 individual assignment: reproducible reports with Quarto (R)
 
 This is the template repository
